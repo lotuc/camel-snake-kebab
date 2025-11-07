@@ -1,4 +1,4 @@
-(ns ^:no-doc camel-snake-kebab.internals.string-separator
+(ns ^:no-doc lotuc.camel-snake-kebab.internals.string-separator
   (:require [clojure.string :as string])
   #?(:clj (:import (java.util.regex Pattern))))
 

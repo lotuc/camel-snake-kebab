@@ -1,5 +1,5 @@
-(ns camel-snake-kebab.core-test
-  (:require [camel-snake-kebab.core :as csk]
+(ns lotuc.camel-snake-kebab.core-test
+  (:require [lotuc.camel-snake-kebab.core :as csk]
             #?(:clj [clojure.test :refer :all]
                :cljs [cljs.test :refer-macros [deftest testing is are]]))
   #?(:clj (:import (clojure.lang ExceptionInfo))))

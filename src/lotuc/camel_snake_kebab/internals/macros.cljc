@@ -1,7 +1,7 @@
-(ns ^:no-doc camel-snake-kebab.internals.macros
+(ns ^:no-doc lotuc.camel-snake-kebab.internals.macros
   #?(:cljs (:refer-clojure :exclude [resolve]))
-  (:require [camel-snake-kebab.internals.alter-name :refer [alter-name]]
-            [camel-snake-kebab.internals.misc :refer [convert-case]]))
+  (:require [lotuc.camel-snake-kebab.internals.alter-name :refer [alter-name]]
+            [lotuc.camel-snake-kebab.internals.misc :refer [convert-case]]))
 
 #?(:cljs
    (defn resolve [sym]
@@ -11,7 +11,7 @@
 
 (defn type-preserving-function [case-label first-fn rest-fn sep]
   `(defn ~(symbol (str "->" case-label)) [s# & rest#]
-     (if (satisfies? camel-snake-kebab.internals.alter-name/AlterName s#)
+     (if (satisfies? lotuc.camel-snake-kebab.internals.alter-name/AlterName s#)
        (let [convert-case# #(apply convert-case ~first-fn ~rest-fn ~sep % rest#)]
          (alter-name s# convert-case#))
        s#)))

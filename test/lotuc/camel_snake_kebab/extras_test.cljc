@@ -1,8 +1,8 @@
-(ns camel-snake-kebab.extras-test
-  (:require [camel-snake-kebab.core :as csk]
-            [camel-snake-kebab.extras :refer [transform-keys]]
-            #?(:clj [clojure.test :refer :all]
-               :cljs [cljs.test :refer-macros [deftest testing is are]])))
+(ns lotuc.camel-snake-kebab.extras-test
+  (:require #?(:clj [clojure.test :refer :all]
+               :cljs [cljs.test :refer-macros [deftest testing is are]])
+            [lotuc.camel-snake-kebab.core :as csk]
+            [lotuc.camel-snake-kebab.extras :refer [transform-keys]]))
 
 (deftest transform-keys-test
   (are [x y] (= x (transform-keys csk/->kebab-case-keyword y))

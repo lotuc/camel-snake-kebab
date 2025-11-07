@@ -1,4 +1,4 @@
-(ns camel-snake-kebab.extras
+(ns lotuc.camel-snake-kebab.extras
   (:require [clojure.walk :refer [postwalk]]))
 
 (defn transform-keys

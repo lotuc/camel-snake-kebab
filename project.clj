@@ -1,12 +1,12 @@
-(defproject camel-snake-kebab "0.4.4-SNAPSHOT"
+(defproject org.lotuc/camel-snake-kebab "0.4.4-SNAPSHOT"
   :min-lein-version "2.5.2"
 
   :description "A library for word case conversions."
-  :url "https://clj-commons.org/camel-snake-kebab/"
+  :url "https://github.com/lotuc/camel-snake-kebab/"
   :license {:name "Eclipse Public License 1.0"
             :url "http://www.eclipse.org/legal/epl-v10.html"}
   :scm {:name "git"
-        :url "https://github.com/clj-commons/camel-snake-kebab"}
+        :url "https://github.com/lotuc/camel-snake-kebab"}
 
   :profiles {:dev {:dependencies [[org.clojure/clojure "1.10.0"]
                                   [org.clojure/clojurescript "1.10.520" :scope "provided"]]
@@ -22,7 +22,7 @@
   :cljsbuild {:builds [{:id "test"
                         :source-paths ["src" "test"]
                         :compiler {:output-to "target/testable.js"
-                                   :main "camel-snake-kebab.test-runner"
+                                   :main "lotuc.camel-snake-kebab.test-runner"
                                    :target :nodejs
                                    :optimizations :simple}}]}
 

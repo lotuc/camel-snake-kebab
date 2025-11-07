@@ -1,7 +1,7 @@
-(ns camel-snake-kebab.internals.string-separator-test
-  (:require [camel-snake-kebab.internals.string-separator :refer [split generic-separator]]
-            #?(:clj [clojure.test :refer :all]
-               :cljs [cljs.test :refer-macros [deftest testing is are]])))
+(ns lotuc.camel-snake-kebab.internals.string-separator-test
+  (:require #?(:clj [clojure.test :refer :all]
+               :cljs [cljs.test :refer-macros [deftest testing is are]])
+            [lotuc.camel-snake-kebab.internals.string-separator :refer [split generic-separator]]))
 
 (deftest split-test
   (testing "regex, string and character separators"

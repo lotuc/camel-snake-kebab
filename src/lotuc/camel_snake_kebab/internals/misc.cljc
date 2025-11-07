@@ -1,6 +1,6 @@
-(ns ^:no-doc camel-snake-kebab.internals.misc
-  (:require [camel-snake-kebab.internals.string-separator :refer [split generic-separator]]
-            [clojure.string :refer [join upper-case capitalize]]))
+(ns ^:no-doc lotuc.camel-snake-kebab.internals.misc
+  (:require [clojure.string :refer [join upper-case capitalize]]
+            [lotuc.camel-snake-kebab.internals.string-separator :refer [split generic-separator]]))
 
 (defn convert-case [first-fn rest-fn sep s & {:keys [separator]
                                               :or   {separator generic-separator}}]

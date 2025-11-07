@@ -1,9 +1,9 @@
-(ns camel-snake-kebab.core
+(ns lotuc.camel-snake-kebab.core
   (:require [clojure.string]
-            [camel-snake-kebab.internals.misc :as misc]
-            #?(:clj [camel-snake-kebab.internals.macros :refer [defconversion]]
-               :cljs [camel-snake-kebab.internals.alter-name])) ;; Needed for expansion of defconversion
-  #?(:cljs (:require-macros [camel-snake-kebab.internals.macros :refer [defconversion]])))
+            [lotuc.camel-snake-kebab.internals.misc :as misc]
+            #?(:clj [lotuc.camel-snake-kebab.internals.macros :refer [defconversion]]
+               :cljs [lotuc.camel-snake-kebab.internals.alter-name])) ;; Needed for expansion of defconversion
+  #?(:cljs (:require-macros [lotuc.camel-snake-kebab.internals.macros :refer [defconversion]])))
 
 (declare
   ->PascalCase
@@ -52,4 +52,4 @@
 (defconversion "SCREAMING_SNAKE_CASE" clojure.string/upper-case clojure.string/upper-case "_")
 (defconversion "snake_case"           clojure.string/lower-case clojure.string/lower-case "_")
 (defconversion "kebab-case"           clojure.string/lower-case clojure.string/lower-case "-")
-(defconversion "HTTP-Header-Case"     camel-snake-kebab.internals.misc/capitalize-http-header camel-snake-kebab.internals.misc/capitalize-http-header "-")
+(defconversion "HTTP-Header-Case"     lotuc.camel-snake-kebab.internals.misc/capitalize-http-header lotuc.camel-snake-kebab.internals.misc/capitalize-http-header "-")
