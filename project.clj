@@ -1,4 +1,4 @@
-(defproject org.lotuc/camel-snake-kebab "0.4.4-SNAPSHOT"
+(defproject org.lotuc/camel-snake-kebab "0.4.3"
   :min-lein-version "2.5.2"
 
   :description "A library for word case conversions."
